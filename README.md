@@ -1,13 +1,3 @@
----
-title: LoopLens
-short_description: Verifier-gated agent that teaches hardware-aware quantum circuit compilation
-colorFrom: indigo
-colorTo: purple
-sdk: docker
-app_port: 7860
-pinned: false
----
-
 <div align="center">
 
 # 🔍 LoopLens
