@@ -16,7 +16,23 @@ pinned: false
 
 *Quantum Learn-A-Thon 2026 · Track 08: Agentic AI in Quantum Computing*
 
-[🌐 **Live website**](https://looplens-foo3.onrender.com/) · [🎬 **Demo video**](https://youtu.be/3erjdpb5Q6E) · [💻 **Source code**](https://github.com/vashita-pandey/LoopLens)
+<br>
+
+<a href="https://looplens-foo3.onrender.com/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20LIVE%20WEBSITE-Try%20LoopLens%20now-6929c4?style=for-the-badge&labelColor=3b1d7a" alt="Live website" height="48"></a>
+&nbsp;
+<a href="https://youtu.be/3erjdpb5Q6E"><img src="https://img.shields.io/badge/%E2%96%B6%20DEMO%20VIDEO-Watch%20on%20YouTube-ff0000?style=for-the-badge&labelColor=7a0000" alt="Demo video" height="48"></a>
+
+<br><br>
+
+<a href="https://youtu.be/3erjdpb5Q6E"><img src="https://img.youtube.com/vi/3erjdpb5Q6E/maxresdefault.jpg" alt="Watch the LoopLens demo video" width="560"></a>
+
+*Click the image to watch the demo*
+
+<br>
+
+| 🌐 Live website | 🎬 Demo video | 💻 Source code |
+|:---:|:---:|:---:|
+| **[looplens-foo3.onrender.com](https://looplens-foo3.onrender.com/)** | **[youtu.be/3erjdpb5Q6E](https://youtu.be/3erjdpb5Q6E)** | **[GitHub](https://github.com/Vidit-Singla/Quantum_Learnathon)** |
 
 </div>
 
@@ -73,8 +89,8 @@ Across 15 cases, restructuring wins 5 (larger GHZ states) and Qiskit's optimizer
 Requires **Python 3.10+** and **Git**. No API key is needed for Replay mode.
 
 ```bash
-git clone https://github.com/vashita-pandey/LoopLens.git
-cd LoopLens
+git clone https://github.com/Vidit-Singla/Quantum_Learnathon.git
+cd Quantum_Learnathon
 python -m pip install -r requirements.txt
 python -m uvicorn server:app --port 8000
 ```
@@ -119,7 +135,7 @@ On Windows PowerShell use `$env:LLM_API_KEY="..."` and so on. Check with `python
 |---|---|
 | `No module named 'qiskit'` | Reinstall with `python -m pip install -r requirements.txt` and start with `python -m uvicorn ...` |
 | Port 8000 in use | Use `--port 8001` |
-| "Run agent" errors | Start the server from inside the `LoopLens` folder |
+| "Run agent" errors | Start the server from inside the `Quantum_Learnathon` folder |
 | Live mode shows "RULE-BASED FALLBACK" | Variables not set in that terminal, or the call failed. Run `python test_llm.py` |
 | LLM returns 404 | Wrong model name. Run `python probe_models.py` |
 
