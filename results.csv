@@ -1,0 +1,16 @@
+task,topology,textbook_swaps,textbook_cx,qiskit_best_cx,restructured_cx,lever
+ghz-0-1-2-n3-linear,linear,1,5,2,2,placement
+ghz-0-1-2-n3-t_shape,t_shape,1,5,2,2,placement
+ghz-0-1-2-3-n4-linear,linear,2,9,6,3,restructure
+ghz-0-1-2-3-n4-ring,ring,1,6,6,3,restructure
+ghz-0-1-2-3-n4-t_shape,t_shape,1,6,3,3,placement
+ghz-0-1-2-3-4-n5-linear,linear,3,13,10,4,restructure
+ghz-0-1-2-3-4-n5-ring,ring,3,13,10,4,restructure
+ghz-0-1-2-3-4-n5-t_shape,t_shape,2,10,7,4,restructure
+bell-0-3-n4-linear,linear,2,7,1,8,placement
+bell-0-3-n4-t_shape,t_shape,1,4,1,4,placement
+cx-0-4-n5-linear,linear,3,10,1,12,placement
+cx-0-4-n5-t_shape,t_shape,2,7,1,8,placement
+ccx-0-1-2-n3-linear,linear,3,15,9,15,placement
+ccx-0-1-2-n3-t_shape,t_shape,3,15,9,15,placement
+ccx-0-1-2-n3-star,star,4,18,9,18,placement

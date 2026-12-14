@@ -1,0 +1,5 @@
+qiskit==2.6.3
+qiskit-aer==0.18.4
+fastapi==0.167.0
+uvicorn==0.54.0
+openai==3.66.0
